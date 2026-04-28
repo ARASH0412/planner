@@ -4,7 +4,7 @@ app = Flask(__name__)
 tasks = []
 task_id_counter = 1
 
-
+#app route path
 @app.route('/')
 def home():
     return "Task Manger app is running"
