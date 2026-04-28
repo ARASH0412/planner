@@ -9,7 +9,7 @@ task_id_counter = 1
 def home():
     return "Task Manger app is running"
 
-
+#added task
 @app.route('/tasks', methods=['GET'])
 def get_tasks():
     return jsonify(tasks)
